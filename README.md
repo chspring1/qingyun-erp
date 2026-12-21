@@ -60,3 +60,23 @@ npm run build    # 构建绿色版到 release-v11/
 ## 打包产物
 
 绿色版 zip 约 117 MB，超过 GitHub 单文件 100 MB 限制，因此未纳入版本库。按上述 `npm run build` 即可本地生成，或单独通过 GitHub Releases 上传。
+
+## 推送到 GitHub
+
+本地已配置好 `origin`（`git@github.com:chspring1/qingyun-erp.git`）与一键推送脚本。首次需要先把本机 SSH 公钥添加到 GitHub：
+
+```bash
+cat ~/.ssh/id_ed25519.pub
+```
+
+之后在仓库根目录任选一种方式推送：
+
+```bash
+git pp                       # 默认提交信息
+git pp "fix: 修复库存计算"    # 自定义提交信息
+git sync                     # 同上
+./push.sh                    # 直接跑脚本
+push.bat                     # Windows 双击或命令行
+```
+
+脚本会自动 `git add -A` → 有变更则 `commit` → `git push -u origin main`。`git pp` / `git sync` 在任意子目录都能用。
