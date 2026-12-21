@@ -31,9 +31,8 @@
 │   │   └── shared/      # 配置类型与默认值
 │   ├── package.json
 │   └── vite.config.ts
-├── 轻云ERP-公众号文案.md          # 通俗版推广文案
-├── 轻云ERP-公众号文案-技术版.md   # 技术版推广文案
-└── 轻云ERP-公众号文章.html        # 带内嵌截图的完整 HTML5 文章
+├── push.sh / push.bat   # 一键推送脚本
+└── README.md
 ```
 
 ## 本地开发
